@@ -1,0 +1,10 @@
+/* src/styles/shop.css */
+
+.shop-page {
+  padding-top: 2rem;
+}
+
+.card img {
+  object-fit: cover;
+  height: 200px;
+}

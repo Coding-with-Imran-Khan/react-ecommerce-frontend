@@ -1,0 +1,10 @@
+@media (max-width: 576px) {
+  .table td {
+    font-size: 0.875rem;
+    vertical-align: middle;
+  }
+
+  .table img {
+    width: 50px;
+  }
+}
